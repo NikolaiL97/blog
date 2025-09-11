@@ -27,10 +27,6 @@ function Content() {
     setError(true);
   };
 
-useEffect(() => {
-console.log('log Content')
-},[])
-
   const { token } = UseUser();
 
   useEffect(() => {
