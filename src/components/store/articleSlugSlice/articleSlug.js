@@ -31,7 +31,6 @@ export const articleSlugSlice = createSlice({
         state.loading = false;
       })
       .addCase(fetchASlug.rejected, (state) => {
-        state.status = 'error';
         state.error = true;
       })
       .addDefaultCase(() => {});
